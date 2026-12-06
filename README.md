@@ -1,5 +1,7 @@
 # attestation_checker
 
+開発、CI、実行コンテナでは Python 3.15 を使用します。
+
 ## Jenkins / Quadlet デプロイ
 
 Jenkins から `build/jenkins.sh` を実行すると、Podman イメージをビルドし、ユーザー単位の systemd Quadlet でアプリケーションをデプロイします。Gunicorn が Flask アプリをコンテナ内の `8080` 番ポートで配信し、ホストの `8083` 番ポートに公開します。
