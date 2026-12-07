@@ -20,7 +20,7 @@ BUILD_TAG=$(date +%Y%m%d%H%M%S)-$(head -c 8 /dev/urandom | base64 | tr -dc 'a-z0
 echo "[INFO] Build tag: $BUILD_TAG"
 
 echo "[INFO] Pulling base image..."
-podman pull python:3.12
+podman pull python:3.15-slim
 
 echo "[INFO] Building image..."
 podman build \
